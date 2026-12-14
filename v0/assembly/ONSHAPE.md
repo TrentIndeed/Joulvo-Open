@@ -30,12 +30,12 @@ shared publicly by link.
    the solids.
 5. Units: the STEP file carries millimetres, so the sizes come in right. To show millimetres in the document, open the document
    menu and set **Workspace units** to millimetre.
-6. Rename the document to something like "Joulvo Gym V0 (stopped prototype, not recommended to build)".
+6. Rename the document to something like "Joulvo V0 (stopped prototype, not recommended to build)".
 7. In the document's properties, put this text in the description:
 
-   > Joulvo Gym V0, the 3D-printed prototype, stopped on November 27, 2026. Not load-tested; not recommended to build: V1 is the
+   > Joulvo V0, the 3D-printed prototype, stopped on November 27, 2026. Not load-tested; not recommended to build: V1 is the
    > version to wait for. Printed parts: CERN-OHL-S-2.0. The parts named PLACEHOLDER are plain stand-ins for bought parts, not their makers' CAD.
-   > Files, build notes and known issues: https://github.com/TrentIndeed/joulvo-gym/tree/main/v0
+   > Files, build notes and known issues: https://github.com/TrentIndeed/Joulvo-Open/tree/main/v0
 
 8. Share it publicly: **Share**, then turn on **Make public** (on the free plan it already is). Check the link in a private browser
    window, signed out: the assembly should open read-only.

@@ -1,8 +1,7 @@
 <p align="center"><a href="https://joulvo.com"><img src="docs/img/v1-covers-on.webp" alt="V1, the current design: a CAD preview picture" width="100%"></a></p>
 
-<h1 align="center">Joulvo Gym</h1>
+<h1 align="center">Joulvo Open</h1>
 <p align="center"><b>The open-source smart gym, in development.</b><br>
-<sub>Formerly Kinetiq Gym. Same project, new name.</sub><br>
 <a href="https://joulvo.com">joulvo.com</a> · <a href="https://joulvo.com/build">The build</a> · <a href="https://joulvo.com/build#parts">Parts &amp; cost</a> · <a href="https://joulvo.com/build#software">App</a> · <a href="https://joulvo.com/#support">Support</a> · <a href="docs/roadmap.md">Roadmap</a> · <a href="https://joulvo.com/#join">Follow the build &amp; kit waitlist</a></p>
 
 A direct-drive motor turns a rope drum, a geared rope guide lays the rope, and the controller sets the resistance in software.
@@ -126,7 +125,7 @@ never included.
 
 ## Kits
 
-The Joulvo Gym Kit, a metal kit (the frame plates, the drum parts, the rope exit and the rack mount, ready to bolt together) is planned
+The Joulvo Open kit, a metal kit (the frame plates, the drum parts, the rope exit and the rack mount, ready to bolt together) is planned
 once a prototype passes load testing. Nothing is for sale yet. [Join the kit waitlist](https://joulvo.com/#join).
 
 ## Support and contributions
@@ -139,7 +138,7 @@ The CNC machine is already in the workshop; support now goes to prototype iterat
 
 For the verified release: hardware under CERN-OHL-S-2.0, documentation under CC BY-SA 4.0, software under GPL-3.0. V0's design
 files come under CERN-OHL-S-2.0 too, and its firmware and Pi app under GPL-3.0. The
-**Joulvo** and **Joulvo Gym** names and logo, and the earlier **KINETIQ** and **Kinetiq Gym** ones, are not licensed: only the
+**Joulvo** and **Joulvo Open** names and logos, including all previous project names and logos, are not licensed: only the
 maker sells kits and machines under them. Details in [LICENSE.md](LICENSE.md).
 
 **This is an untested prototype, not a finished exercise product.** Read [SAFETY.md](SAFETY.md).

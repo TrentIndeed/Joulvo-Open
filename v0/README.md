@@ -1,4 +1,4 @@
-# Joulvo Gym V0: the 3D-printed prototype
+# Joulvo V0: the 3D-printed prototype
 
 > ## Not recommended to build
 >
@@ -9,7 +9,7 @@
 
 ## What V0 is
 
-V0 is the first physical build of Joulvo Gym, an open-source smart gym in development: a motorised cable trainer that hangs on a
+V0 is the first physical build of Joulvo, an open-source smart gym in development: a motorised cable trainer that hangs on a
 rack upright, with the resistance made by a direct-drive motor turning a rope drum. V0 was printed on a desktop printer (Bambu
 Lab P2S; the first plates in PLA, later ones in PETG) from the October 2026 design, then fixed part by part through 44 print
 plates as problems turned up during the build.

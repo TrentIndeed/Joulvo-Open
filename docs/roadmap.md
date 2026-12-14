@@ -49,7 +49,7 @@ rest of the hardware design (CERN-OHL-S-2.0). Supplier CAD is not included.
 
 ## After the release
 
-- **The Joulvo Gym Kit**, a metal kit: the five frame plates, the drum parts, the rope exit and the rack mount, made by Trent. Printed-part sets and complete machines may follow. Nothing is for sale before testing; the website
+- **The Joulvo Open kit**, a metal kit: the five frame plates, the drum parts, the rope exit and the rack mount, made by Trent. Printed-part sets and complete machines may follow. Nothing is for sale before testing; the website
   has a kit waitlist.
 - **Contributions** open with the verified release. Until then there is no tested design to contribute to. After it, useful
   contributions are build reports (revision, materials, settings, measurements and photos), CAD changes with what they
@@ -63,8 +63,7 @@ For the verified release:
 - documentation and images: CC BY-SA 4.0;
 - software: GPL-3.0.
 
-Anyone will be able to build the design, change it and share their changes under these licenses. The Joulvo and Joulvo
-Gym names and logo, and the earlier KINETIQ and Kinetiq Gym ones, are not licensed: only the project's maker sells kits and
+Anyone will be able to build the design, change it and share their changes under these licenses. The Joulvo and Joulvo Open names and logos, including all previous project names and logos, are not licensed: only the project's maker sells kits and
 machines under them. Supplier CAD and the ODrive firmware keep their own terms.
 
 ## Supporting the project

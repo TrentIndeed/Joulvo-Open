@@ -6,7 +6,7 @@ parts, laid out as PlatformIO merges them: the second-stage bootloader at 0x0, t
 
 | Part | Version | Licence | Copyright |
 |---|---|---|---|
-| This firmware: `../src/`, `../include/` | 0.4.2 (bench build) | GPL-3.0 ([../LICENSE.md](../LICENSE.md), text in `../../LICENSES/GPL-3.0.txt`) | the maker of Joulvo Gym |
+| This firmware: `../src/`, `../include/` | 0.4.2 (bench build) | GPL-3.0 ([../LICENSE.md](../LICENSE.md), text in `../../LICENSES/GPL-3.0.txt`) | the maker of Joulvo |
 | Arduino core for the ESP32 (arduino-esp32), and the `boot_app0` image that ships with it | 2.0.17 | LGPL-2.1-or-later ([licenses/LGPL-2.1.txt](licenses/LGPL-2.1.txt)) | Espressif Systems and the arduino-esp32 contributors; parts by the Arduino team |
 | ESP-IDF: the bootloader, the partition table format and the precompiled IDF libraries in the Arduino core (drivers such as TWAI and USB serial, FreeRTOS port, system) | v4.4.7 | Apache-2.0 ([licenses/Apache-2.0.txt](licenses/Apache-2.0.txt)) | Espressif Systems (Shanghai) Co., Ltd. |
 | Third-party components inside ESP-IDF that the application may link, among them the FreeRTOS kernel (MIT), newlib (BSD-style and other permissive licences) and TinyUSB (MIT) | as in ESP-IDF v4.4.7 | each component's own licence, listed in ESP-IDF's sources | their authors |

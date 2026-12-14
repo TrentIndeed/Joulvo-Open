@@ -2,7 +2,7 @@
 
 **Contributions are closed until the verified release.**
 
-Joulvo Gym (formerly Kinetiq Gym) is being built and tested as a physical prototype now. V1's CAD, build files and software are
+Joulvo is being built and tested as a physical prototype now. V1's CAD, build files and software are
 released together once the prototype has passed load testing. Until then there is no tested design to contribute to, so this
 repository does not take pull requests, design proposals or build reports.
 
@@ -22,4 +22,4 @@ software. This file will then describe how to propose a change and how changes a
 maintainer before it reaches `main`.
 
 By contributing, you will agree that your contribution is licensed under the licences in [LICENSE.md](LICENSE.md). The Joulvo
-name and logo, and the earlier Kinetiq name and logo, are not part of those licences.
+and Joulvo Open names and logos, along with all earlier project names and logos, are not part of those licences.

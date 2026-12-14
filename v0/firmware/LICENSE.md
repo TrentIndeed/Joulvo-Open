@@ -1,6 +1,6 @@
 # Licence
 
-Copyright (c) 2026 the maker of Joulvo Gym.
+Copyright (c) 2026 the maker of Joulvo.
 
 The firmware in this folder (`src/`, `include/`, `test/`, `tools/`, `platformio.ini`) is free software under the GNU General
 Public License v3.0 (GPL-3.0). The full text is in [../LICENSES/GPL-3.0.txt](../LICENSES/GPL-3.0.txt). You may use, study,
@@ -15,4 +15,4 @@ Not covered by this licence:
   firmware 0.6.12-1 (where it came from: `test/fixtures/SOURCES.md`). It is used only by the tests.
 - The libraries and toolchains PlatformIO fetches at build time (ArduinoJson, the Teensy and ESP32 Arduino cores, FlexCAN_T4)
   are not included here and keep their own licences.
-- The names Joulvo, Joulvo Gym and Kinetiq and their logos are not licensed: see the repository's `LICENSE.md`.
+- The names Joulvo and Joulvo Open, their logos and all earlier project names and logos are not licensed: see the repository's `LICENSE.md`.
