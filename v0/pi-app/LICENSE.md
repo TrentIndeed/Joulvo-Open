@@ -1,6 +1,6 @@
 # Licence
 
-Copyright (c) 2026 the maker of Joulvo Gym.
+Copyright (c) 2026 the maker of Joulvo.
 
 The app in this folder (`server/`, `web/`, `deploy/`, `docs/`) is free software under the GNU General Public License v3.0
 (GPL-3.0). The full text is in [../LICENSES/GPL-3.0.txt](../LICENSES/GPL-3.0.txt). You may use, study, change and share it; if
@@ -13,4 +13,4 @@ Not covered by this licence:
 
 - The fonts in `web/fonts/` (Barlow Semi Condensed) are under the SIL Open Font License 1.1: see `web/fonts/OFL.txt`.
 - The Python packages `install.sh` installs (pyserial, qrcode) are not included here and keep their own licences.
-- The names Joulvo, Joulvo Gym and Kinetiq and their logos are not licensed: see the repository's `LICENSE.md`.
+- The names Joulvo and Joulvo Open, their logos and all earlier project names and logos are not licensed: see the repository's `LICENSE.md`.

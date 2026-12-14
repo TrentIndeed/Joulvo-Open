@@ -1,6 +1,6 @@
 ISO-10303-21;
 HEADER;
-FILE_DESCRIPTION(('Joulvo Gym V0 printed part screw_end_tower_v3'),'2;1');
+FILE_DESCRIPTION(('Joulvo V0 printed part screw_end_tower_v3'),'2;1');
 FILE_NAME('screw_end_tower_v3.step','2026-11-27T00:00:00',(''),(''),'Open CASCADE STEP processor 7.8','Open CASCADE 7.8','');
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
 ENDSEC;

@@ -23,7 +23,7 @@ Built 2026-11-27; released 2026-11-28 after the maker's review. Files added 2026
 
 | Finding | Detail | Fix |
 |---|---|---|
-| STL headers | The source STLs had blank headers or "STL Exported by Open CASCADE Technology". | Every STL rewritten with its triangles unchanged and the header "Joulvo Gym V0 printed part: <name>". |
+| STL headers | The source STLs had blank headers or "STL Exported by Open CASCADE Technology". | Every STL rewritten with its triangles unchanged and the header "Joulvo V0 printed part: <name>". |
 | STEP headers | The source STEPs carried the generic Open CASCADE file name, author and product names (no paths, no names). | FILE_NAME, FILE_DESCRIPTION and the product name replaced by the part's plain name; geometry untouched; each re-read as one valid solid. |
 | side_right.stl not watertight | One non-manifold edge, 0.1 mm long, where two faces of the solid meet edge to edge. It is in the original CAD: the STEP is one valid solid, and re-tessellating it gives the same edge. | Accepted and documented (KNOWN_ISSUES.md section 9): the part was printed from this file, and fixing it would mean inventing geometry. |
 | battery_hold_down_pad: 2 bodies | The plate file held both identical 10 x 39 x 1 mm pads (2 bodies; the STEP 2 solids). | One pad shipped (one body, one solid), quantity 2. |

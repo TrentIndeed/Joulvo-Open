@@ -1,5 +1,5 @@
 {
- "name": "Joulvo Gym V0 design files",
+ "name": "Joulvo V0 design files",
  "status": "released 2026-11-28; files added 2026-11-30; not recommended to build; not load-tested",
  "built": "2026-11-27",
  "licences": {
@@ -9,7 +9,7 @@
  },
  "counts": {
   "files": 350,
-  "bytes": 194248064,
+  "bytes": 194248350,
   "printed_parts": 44,
   "stl": 44,
   "step": 44,
@@ -1875,8 +1875,8 @@
  "files": [
   {
    "path": "assembly/ONSHAPE.md",
-   "bytes": 3675,
-   "sha256": "d8c2449946f82719b2e2cff677a6b4f94f0e6a707c6430018e965a62b3c087ba"
+   "bytes": 3668,
+   "sha256": "fe4f23d031abea6fe2503686305892b01e9abb66d03e0261e0446617b4307303"
   },
   {
    "path": "assembly/V0_assembly_with_placeholders.glb",
@@ -1890,8 +1890,8 @@
   },
   {
    "path": "assembly/V0_full_assembly.step",
-   "bytes": 22426526,
-   "sha256": "5d77101ea8ad99508bc8b44841513736385dff294631b67f53d53944a6e41505"
+   "bytes": 22426522,
+   "sha256": "d05b6467399a5c5cc446bfe9f302d78eb3bd631f33aaf0be5bb89f0330ab8fd8"
   },
   {
    "path": "bom.csv",
@@ -2180,8 +2180,8 @@
   },
   {
    "path": "firmware/LICENSE.md",
-   "bytes": 1126,
-   "sha256": "e1797cb595f36afc5ca71f70c5020b0b54b3bdc4fe38f042c2eb36ed3ac084db"
+   "bytes": 1151,
+   "sha256": "72277d54dc193023810a7ede7de795716676d4c55efdcba31371541c64bd2155"
   },
   {
    "path": "firmware/platformio.ini",
@@ -2210,8 +2210,8 @@
   },
   {
    "path": "firmware/prebuilt/NOTICES.md",
-   "bytes": 2885,
-   "sha256": "00f8f4f2bf3a805ddf418f88c5d5c032a759f5defa6a546317ae03d1e6703c85"
+   "bytes": 2881,
+   "sha256": "391dced38b391a25fe96092e8d00a4b673eecc35b4eb78213965ede8962f97aa"
   },
   {
    "path": "firmware/README.md",
@@ -2310,8 +2310,8 @@
   },
   {
    "path": "LICENSES.md",
-   "bytes": 2357,
-   "sha256": "81d861cdbc80bb76fe700e4a6048de5270d6de2748895641f1eabd99fa8f3401"
+   "bytes": 2390,
+   "sha256": "3327e87ad11b5b67786fa46a815f926e45575b03ed8a9d75b82b9fd001da0ceb"
   },
   {
    "path": "made-parts/README.md",
@@ -2375,8 +2375,8 @@
   },
   {
    "path": "pi-app/LICENSE.md",
-   "bytes": 934,
-   "sha256": "a66613e2ae443cdb87ed8e03f95389d5d4db005a3cd463b39835c9d1297f0241"
+   "bytes": 959,
+   "sha256": "514c48e53ba5ee5c9fd709c7773591d67f10e3777aabb5d721bca25053ab3630"
   },
   {
    "path": "pi-app/README.md",
@@ -2830,203 +2830,203 @@
   },
   {
    "path": "printed-parts/battery_front_pad.step",
-   "bytes": 15741,
-   "sha256": "8efef966359e56a6ec0c1ff692ff69d1bd52388bddd791235285211ba6161612"
+   "bytes": 15737,
+   "sha256": "acd24c13ff406ab81a932b854415311867ddda394c76bed2763e4edc54166965"
   },
   {
    "path": "printed-parts/battery_front_pad.stl",
    "bytes": 684,
-   "sha256": "b8596d18c5b042ad83a1ba71ab1c48e5b084c08769043556f3755023441ef9a8"
+   "sha256": "bafcf90ec3b804be8bfd8304d347d9f958cb7eb8559f94223c6c838eb1e76ca2"
   },
   {
    "path": "printed-parts/battery_hold_down_pad.step",
-   "bytes": 15520,
-   "sha256": "fb67927789d301f9cfac49d9d22142fb58baa87f4c66fa8c1f657ccea859fff2"
+   "bytes": 15516,
+   "sha256": "ddcda13cde7f89fda156dcd888ad5446ad27bf8cce4babbbc6839bddf682b7fe"
   },
   {
    "path": "printed-parts/battery_hold_down_pad.stl",
    "bytes": 684,
-   "sha256": "376e73cb40bd10bd5a36afeac31d416f924744bcd9cc2734c35c6b0184c0fc0c"
+   "sha256": "6b9471175e32feecffb613574dd77c31e6697d96e79d86bbebe879a67503437d"
   },
   {
    "path": "printed-parts/battery_separator_pad.step",
-   "bytes": 15566,
-   "sha256": "43c87855bb9e9f9d5eb8b3f3f968ad3ab1a4ec7f40c9d6de8fac970cfa74ffc5"
+   "bytes": 15562,
+   "sha256": "0c1eddb48b7fd7d6cc936b376c7590d960535ba92fdaafe7d40ad33514149bf2"
   },
   {
    "path": "printed-parts/battery_separator_pad.stl",
    "bytes": 684,
-   "sha256": "8b4e26c64490a717b4515a327729378e496280c8174ab14c69c665b50def4d69"
+   "sha256": "87ccc1e7517310e078c285c9d5c33d64289abedf469b57e27a11f212aca60975"
   },
   {
    "path": "printed-parts/bearing_cheek_left_front_v2.step",
-   "bytes": 28754,
-   "sha256": "cd05de09dc119a32062e1bc622261d65ac17cf75a87fe6df4b6dbb48fa8b6b47"
+   "bytes": 28750,
+   "sha256": "7dcf4ebf0e3b2cfca833457107f1929d9a7fc2ebfae957cfb646856e3a409c2f"
   },
   {
    "path": "printed-parts/bearing_cheek_left_front_v2.stl",
    "bytes": 152484,
-   "sha256": "997645c088c5412dc5e648b79262724f1f4ef3314f3dffdfeb9e421a1ea40379"
+   "sha256": "c8e0f8e7b442faefe50c0f7443ad1f7c20e236ca837b3617f109bb23689ef35c"
   },
   {
    "path": "printed-parts/bearing_cheek_left_rear_v2.step",
-   "bytes": 28750,
-   "sha256": "1aa9fb27f9a86a032739ec9c866285c193dffce6317257aa7b9c314bc5da4c3b"
+   "bytes": 28746,
+   "sha256": "7641fc39e6ba3e6d4e0d66819c3102de8c5ef0cad4bd34fbeaf09aa2bfdbbb86"
   },
   {
    "path": "printed-parts/bearing_cheek_left_rear_v2.stl",
    "bytes": 152484,
-   "sha256": "446c09034ed4e30ae24d22bece147e53e76b2ab7651d360469ea37a92ae8daab"
+   "sha256": "d2017a5e61f4721fc446bc8177d7dffbbb7f8d5c89fa2ea7476073c9886bb35b"
   },
   {
    "path": "printed-parts/bearing_cheek_right_front_v2.step",
-   "bytes": 26512,
-   "sha256": "002079567af53e35310b2161810a1de14eac058fbc10372a0abee59fd6b1dd34"
+   "bytes": 26508,
+   "sha256": "7bc258dd6a0c165ac8c5639d0973216ac13f38b3b6494b527411273fe8f04828"
   },
   {
    "path": "printed-parts/bearing_cheek_right_front_v2.stl",
    "bytes": 152484,
-   "sha256": "4e43d94390eebeac49bfc18795ef257336b691fcce269ed48498b6b0d6b5c957"
+   "sha256": "5f37f6c2d423a4a0a1f83fcacc21a7bb19b70e4dfa473e507e1c372282ff3106"
   },
   {
    "path": "printed-parts/bearing_cheek_right_rear_v2.step",
-   "bytes": 26508,
-   "sha256": "9dc52e127e172036932b4bd40630a6881a08db13bedbf8aa9f2bb7a8a9b4d228"
+   "bytes": 26504,
+   "sha256": "cbc446e2d45e732a5393f8e9a98c942d5833a073e4fd8fc6f99238f73a96df41"
   },
   {
    "path": "printed-parts/bearing_cheek_right_rear_v2.stl",
    "bytes": 152484,
-   "sha256": "474d5e6a81e915a7a4a0979a5e4e06eadcd1c04bb74508d068863dfa73f7f1e5"
+   "sha256": "71ed77de92257dd38052a7364818b4a85e62836fe57b754caa14f082ccb86b7c"
   },
   {
    "path": "printed-parts/bearing_holder_left_v2.step",
-   "bytes": 183828,
-   "sha256": "7363edeee0d5922ac3e8352578bc630ca61a3f6c854c7005684cd26373543e0a"
+   "bytes": 183824,
+   "sha256": "e38d455dcbdd034db1aab963bc9d35863bb1af8d42976f8869c65531dc77ef87"
   },
   {
    "path": "printed-parts/bearing_holder_left_v2.stl",
    "bytes": 437684,
-   "sha256": "3e21a50e97e445be39ea5db0f4237fb8102f3496c77a6e8a39c5105325ae4c33"
+   "sha256": "afb9e32393318bc4e5327d545a7fc2d2672beb77270901e5fc2a011ef3e5abe6"
   },
   {
    "path": "printed-parts/bearing_holder_right_v2.step",
-   "bytes": 181320,
-   "sha256": "feb76387b5fce07696e05538482578984671d8ced72e2bd9c6970bbf27f66a60"
+   "bytes": 181316,
+   "sha256": "9d59697002d56edb13d480380326386273d7bc80e2c09075711783733d5864b2"
   },
   {
    "path": "printed-parts/bearing_holder_right_v2.stl",
    "bytes": 437684,
-   "sha256": "35580579f9d8fc015e1aad6664807bb0ba7f16de6f8c95893ea7216019f672f3"
+   "sha256": "0db677a2c21150edea6ae641b8c6c7febe83444f8264ded57eccad6346ebf87a"
   },
   {
    "path": "printed-parts/cheek_nut_keeper.step",
-   "bytes": 75651,
-   "sha256": "0f13636ff3999d88c1f62c498b93626abffe407c973ed52a58c0b56790c36d7e"
+   "bytes": 75647,
+   "sha256": "e5f8559cfd576a6515208c2a3ea4a16e8867d9f68a5e037faec5a3244ef2391b"
   },
   {
    "path": "printed-parts/cheek_nut_keeper.stl",
    "bytes": 182884,
-   "sha256": "ce95da4808eaff9527a389dc0a11c3ea2e5a1c1bd65fb7c777ac5a7d94c0ecaf"
+   "sha256": "9029dda1ac1dfa1c86caa592925ad2b430c7e6fb97045d66d0bf5cf54ea905f1"
   },
   {
    "path": "printed-parts/cover_left_v2.step",
-   "bytes": 721769,
-   "sha256": "46124f0a8b9cab2c99b3488dc44acbb3606a12b70f8110eb02ffcebc08b62c56"
+   "bytes": 721765,
+   "sha256": "338e878e8a6cb694df1551289db891ceb4bea9f663ee57010c95d6c75ec3c9c1"
   },
   {
    "path": "printed-parts/cover_left_v2.stl",
    "bytes": 2565684,
-   "sha256": "c2ff7baf4d697d75608ddd5afdcbafc48f68d4f0c9459cb7c04188b34942906d"
+   "sha256": "82c820cccb084b7f2a9643fb4d7c2e1e0d213d1c9617d8720db028910caa3056"
   },
   {
    "path": "printed-parts/cover_right_v2.step",
-   "bytes": 587752,
-   "sha256": "f01df70cbe48313fe0af386543580dc2d244dad4607126eff71086d6b0773706"
+   "bytes": 587748,
+   "sha256": "dab4324bf9b2ac30ed76d5f9cc82cce4183db2bdf4c7d1ece711cb1788deb447"
   },
   {
    "path": "printed-parts/cover_right_v2.stl",
    "bytes": 2983184,
-   "sha256": "f887977873c053bdf2ba26503447b0660207334979e40402b2082bc261068cf9"
+   "sha256": "ec53650dd6877c0e3f0bc62f7e7ee3b7d5be67fbee0779c97dfbda328777edd3"
   },
   {
    "path": "printed-parts/drum_gear_27T.step",
-   "bytes": 3967830,
-   "sha256": "1495e443fdc5f3ae9eec4d988e934c4e2aa8082d25a08b60fbdb078bd90880ec"
+   "bytes": 3967826,
+   "sha256": "fbc695b72be3ac804dcadf9bdbef96df16f3e657fccc409060a83002427eec3f"
   },
   {
    "path": "printed-parts/drum_gear_27T.stl",
    "bytes": 621284,
-   "sha256": "a397da26ed789201cccf16ed05991d6fdca5c4020a20babdc22c1a09391e3635"
+   "sha256": "90f75a3d464da75d7ea78321fd507b7728a994a6564cb3525b9fc3c1053b7da7"
   },
   {
    "path": "printed-parts/drum_v4.step",
-   "bytes": 1281377,
-   "sha256": "e64d93071ea2affe853bea90e08a114d3a47b3fb700069ef9fce75772ad0c564"
+   "bytes": 1281373,
+   "sha256": "b2241b871a0606d96db912fdc995f5fa8ca766619bae7d34ced183c8d097fc51"
   },
   {
    "path": "printed-parts/drum_v4.stl",
    "bytes": 1353184,
-   "sha256": "c967decbee2f8782639da924e9384e6b16b56a977a97f6891a8d77c24e7b2cde"
+   "sha256": "4218d947f7404deeb590b1d9029eae224f9858f7e575cee4fde222309297b423"
   },
   {
    "path": "printed-parts/dxf/battery_front_pad.dxf",
-   "bytes": 19404,
-   "sha256": "e198fb55e6db35436a89e8af99e0c6b2b2e015c7efc1e4aa72b5b3e6cd1db45f"
+   "bytes": 19405,
+   "sha256": "f22f33dec22f1eb76aac0c15a459d9d4a37215d59e5b5f85b4bb9ad51301b832"
   },
   {
    "path": "printed-parts/dxf/battery_hold_down_pad.dxf",
-   "bytes": 19220,
-   "sha256": "d2291d14b0625fe0f0ce69fdfe9b537f5d0fcf3e661952d6665392ca3fe422c2"
+   "bytes": 19221,
+   "sha256": "09ffd38391db0d6cffa4d2e77adbf64972e431d81b79ab2123cf02a84705beb9"
   },
   {
    "path": "printed-parts/dxf/battery_separator_pad.dxf",
-   "bytes": 19228,
-   "sha256": "a1c34c7b36c52a35403dc1943f821445cce1d7f11fcbf829c06aee5a0404a559"
+   "bytes": 19229,
+   "sha256": "05fc82350c4c34456b9f90e8ab7076e047dabfdd55676f839ab74139a3a3303d"
   },
   {
    "path": "printed-parts/dxf/bearing_cheek_left_front_v2.dxf",
-   "bytes": 19894,
-   "sha256": "0507d706e0623caa72b929d6f9cc931896d1a7314a784a90ed8fe330296cadcd"
+   "bytes": 19895,
+   "sha256": "d4dd9a729c1ccc914838273b7a2d7ce9a3ff2d0e044b02c761e40ffe0c8b1d98"
   },
   {
    "path": "printed-parts/dxf/bearing_cheek_left_rear_v2.dxf",
-   "bytes": 19894,
-   "sha256": "b467be3f5b68a9ab2cc1c0ca256b048de0b85859346e1b5a89bfb378e9eec0e3"
+   "bytes": 19895,
+   "sha256": "7bf99f17e6826780e7bccf044b28c343dc12f7736f77fe9d39f781ed092ccd0e"
   },
   {
    "path": "printed-parts/dxf/bearing_cheek_right_front_v2.dxf",
-   "bytes": 19893,
-   "sha256": "8299786e43cf62e5024110b0660b1d0db0a161eca8dea2156d62903d33243023"
+   "bytes": 19894,
+   "sha256": "abe00e71d9e9d6860ee2159c9fbef7ea615e3a1ffd894016e88229980d29a497"
   },
   {
    "path": "printed-parts/dxf/bearing_cheek_right_rear_v2.dxf",
-   "bytes": 19893,
-   "sha256": "6a68085bafdf8fae0c29e9da62d03e484f38625cf1bdc1f0347a1cedecca2036"
+   "bytes": 19894,
+   "sha256": "c56a4736b8205dfa7ea5c3d7706825c2b2cb2f0600554d691acb97f8337fde96"
   },
   {
    "path": "printed-parts/dxf/bearing_holder_left_v2.dxf",
-   "bytes": 19894,
-   "sha256": "5000208df07a6aded3b8b0145af83a7e531d186054a923870e3a04285c601cf2"
+   "bytes": 19895,
+   "sha256": "7a592a99fcf47eb89c668cc54c71a21d584a65a7b554965d0968fbfa82830bae"
   },
   {
    "path": "printed-parts/dxf/bearing_holder_left_v2_cross_section.dxf",
-   "bytes": 27145,
-   "sha256": "880b09dd20928b04fe254a61a638b7986d53df088d794a3838ab85978a600848"
+   "bytes": 27146,
+   "sha256": "88cba47af8bfcee08058b73e3a49b043dcd4c7853a76dfebd7decf1ec45d0224"
   },
   {
    "path": "printed-parts/dxf/bearing_holder_right_v2.dxf",
-   "bytes": 19895,
-   "sha256": "fa8c86b83d0a52195185adedee6914c74bedbca7b19cc540435be5e23980b473"
+   "bytes": 19896,
+   "sha256": "8380cbeb84615844ea223ff606e127fe15f2d3a1dc718a6290b9521bc29aaa61"
   },
   {
    "path": "printed-parts/dxf/bearing_holder_right_v2_cross_section.dxf",
-   "bytes": 27138,
-   "sha256": "05e9cf80e1bb6e0649e97796fcf1247fe27584f673f179ea8020d4132634786a"
+   "bytes": 27139,
+   "sha256": "31d29c225123aaf485cf9cf0bb4bcf36d3817bcb2b988e0d3eca7564a77db7e6"
   },
   {
    "path": "printed-parts/dxf/cheek_nut_keeper.dxf",
-   "bytes": 21952,
-   "sha256": "557ce86ed48630a9fb8c268d799f249b9f5f89e3675716691f838a7bd9a827ec"
+   "bytes": 21953,
+   "sha256": "a1557f2b73a6a2743e136192b372a37d64c97599f1b3592c757291ff117c3f18"
   },
   {
    "path": "printed-parts/dxf/contact_sheet.png",
@@ -3035,153 +3035,153 @@
   },
   {
    "path": "printed-parts/dxf/cover_left_v2.dxf",
-   "bytes": 24035,
-   "sha256": "bad3d3eb0ec70c2ebbb5ae1c09078a2918d5fcaa564d509ff850ede68304038d"
+   "bytes": 24036,
+   "sha256": "7165c5fc02d837e2e76b71be6563c5afa8dce7b1c39581d75ffd90c81281db70"
   },
   {
    "path": "printed-parts/dxf/cover_left_v2_cross_section.dxf",
-   "bytes": 20007,
-   "sha256": "45d4a23b865c7289e60f16644df52b92e0beba4d078c49f73ba179b196060c9f"
+   "bytes": 20008,
+   "sha256": "72e5c52a0702bdd26dfdb3ec072a74d201e53adbfa3052a46194ad5fc747a32e"
   },
   {
    "path": "printed-parts/dxf/cover_right_v2.dxf",
-   "bytes": 25401,
-   "sha256": "8c9c1fd9d459bfe2e1fc14cbb03e76664b1db4877102a30c4adb282ffbc397f4"
+   "bytes": 25402,
+   "sha256": "2ecdc83463d8e818ed8a1bbfa12f9745c10060e3078a35e648ee814fa814a9dc"
   },
   {
    "path": "printed-parts/dxf/cover_right_v2_cross_section.dxf",
-   "bytes": 20043,
-   "sha256": "5154e5034138800517cd17a93d4b5b70b529c3d94218d475f194f3727dbd190d"
+   "bytes": 20044,
+   "sha256": "07372740dabf2cc32656a699134e1b6fd383d868c6204685e640d7fa40659f73"
   },
   {
    "path": "printed-parts/dxf/drum_gear_27T.dxf",
-   "bytes": 178162,
-   "sha256": "c423a518765379e142f97bfdef5ed9c6f83b5fad356f551df4d6f79efa522367"
+   "bytes": 178163,
+   "sha256": "89748fe339b6fa89dc9a2e0405978a2ccbabbf2ba1c78093569dade78e44502e"
   },
   {
    "path": "printed-parts/dxf/drum_v4.dxf",
-   "bytes": 18899,
-   "sha256": "2b006f53c21f743b3ede70a94062efba44466c170288ee55fc94fa05bf5b0090"
+   "bytes": 18900,
+   "sha256": "60d98321dcfbc91756047325dcf448f93daad6e1f57b4fed54f06972d6e776b3"
   },
   {
    "path": "printed-parts/dxf/drum_v4_cross_section.dxf",
-   "bytes": 44644,
-   "sha256": "212a4e7810895391955efb6b78fcfbb8cd0326021d552f3710fc50cdd493f97c"
+   "bytes": 44645,
+   "sha256": "7c7c9c21d486846ea4737f94cf0dd4178fbc52a03bfd9bcab2947867d1cd7fe3"
   },
   {
    "path": "printed-parts/dxf/exit_bearing_housing_v3.dxf",
-   "bytes": 37360,
-   "sha256": "ff511a073beb78c5025d90ecba682d0e463f9410cb00b104cc677215402491da"
+   "bytes": 37361,
+   "sha256": "1a18991727e7ffe1c943616613ed27c835a3aa5ff6b19674df415ff6caf238d6"
   },
   {
    "path": "printed-parts/dxf/exit_bearing_housing_v3_cross_section.dxf",
-   "bytes": 29244,
-   "sha256": "58a2f656880f1ba910977d8d187a580447c38f3a2560a77d987c641290931939"
+   "bytes": 29245,
+   "sha256": "231b907e23dbc577947672175dd92c2baa3b9b8d2584c52658e19105f1b2a29f"
   },
   {
    "path": "printed-parts/dxf/exit_carrier_v6.dxf",
-   "bytes": 26148,
-   "sha256": "d81cc0813be7d358928c3469d8b260131386d3f15d38360b7b978adab903f3fd"
+   "bytes": 26149,
+   "sha256": "3d33960fb418e4742310f166f0502c2e3cfeb3ec74214f2bc8a921faa004114e"
   },
   {
    "path": "printed-parts/dxf/exit_carrier_v6_cross_section.dxf",
-   "bytes": 42167,
-   "sha256": "a12abd783b47cecbb775e78c2670200cadd4fb3944578c1ce595646defa389ba"
+   "bytes": 42168,
+   "sha256": "e3dadc326ef8bf77ce26ebceb2fd6460541bf042dc6eb66c5e10366daa53280a"
   },
   {
    "path": "printed-parts/dxf/exit_clamp_bar_left_v6.dxf",
-   "bytes": 23128,
-   "sha256": "177cd9ff86baebef4a9604977ff346bb7d1ad57652528dca98d99ec1c04b4c07"
+   "bytes": 23129,
+   "sha256": "e1144f1fea24afdcb44d5691c41575c64de364e54dcd50754058015034a33599"
   },
   {
    "path": "printed-parts/dxf/exit_clamp_bar_right_v6.dxf",
-   "bytes": 23187,
-   "sha256": "0a965ea1044f95377c397660228f80b4f9c31e3b9c11872c8e5a8a8f425b15ba"
+   "bytes": 23188,
+   "sha256": "6ec0e645e90483338ca9603d7ba08c058c3db195df1180f73097a957bd958604"
   },
   {
    "path": "printed-parts/dxf/exit_front_retainer_v3.dxf",
-   "bytes": 64627,
-   "sha256": "546fa0d28963fda2b189981ee51d8e470903a2410f921de0e04e7d7dd198fdcf"
+   "bytes": 64628,
+   "sha256": "ee13b5d546f8d5741afc8ec3cf356165d5ffcb56ffcc2e1c728e7ff2ebd1ef26"
   },
   {
    "path": "printed-parts/dxf/exit_rear_retainer_v4.dxf",
-   "bytes": 27103,
-   "sha256": "f734b752c7f8a0de6b5f5d7175f7f761cf4c6c0342dbce96ca548828d8861d97"
+   "bytes": 27104,
+   "sha256": "6a96bc783bd171df332efb34bd9c02f7fa77901f892a48ff55bf92160c5923c3"
   },
   {
    "path": "printed-parts/dxf/fan_duct_frame.dxf",
-   "bytes": 20011,
-   "sha256": "8e0eaded959da7645f9f8b4c2ddbd431650f77167a32c26a1b7fc20828ecd36c"
+   "bytes": 20012,
+   "sha256": "4ab0dfa78b60d18bc27209b01c650d3eca465d0bab9ce4655874f5a9296e58ef"
   },
   {
    "path": "printed-parts/dxf/fixed_roller_bracket_v3.dxf",
-   "bytes": 93807,
-   "sha256": "bf3ee22d07bf030443610128cd0f57a867953ef573787592c7be7668fa4e5198"
+   "bytes": 93808,
+   "sha256": "aa60cbb454e0d3a33538c773832b6bcd3e42fb718475a534f3409ffcff26e041"
   },
   {
    "path": "printed-parts/dxf/frame.dxf",
-   "bytes": 26333,
-   "sha256": "9a4234d764b26c92815aeaf9407fbd68668c814a6516e9a69efa1500cd502a1e"
+   "bytes": 26334,
+   "sha256": "4f34181e2f71c214a0349798b492855b8881b98b4e62f3da7f13550361c9c94f"
   },
   {
    "path": "printed-parts/dxf/frame_cross_section.dxf",
-   "bytes": 20675,
-   "sha256": "d3a402945aa73c058597a4ded5eeab6f4f709a833b960e77758a9df3fd9e0323"
+   "bytes": 20676,
+   "sha256": "5296745a6b44da2a00329c6b69c5793eff9cc9be788491aff83696b77f6fffa3"
   },
   {
    "path": "printed-parts/dxf/front_board_plate_v3.dxf",
-   "bytes": 23713,
-   "sha256": "bb457b1e36ef6a82d53469c4c6d1c6dc7b03271da9322679738a94f829107d90"
+   "bytes": 23714,
+   "sha256": "1cc9d623e14848a6c5e9490a2c614b2be47330dfaeeaf58f2540e1216d91be7e"
   },
   {
    "path": "printed-parts/dxf/front_board_plate_v3_cross_section.dxf",
-   "bytes": 20149,
-   "sha256": "c921faa0f44bed6c478a54a1082ef80b742471df7dc297a35d98574c57ae4279"
+   "bytes": 20150,
+   "sha256": "05cf9f974160921b035e81830e1bafefd39552aa58fc5ea05f1603e3e96bbf44"
   },
   {
    "path": "printed-parts/dxf/gear_tie.dxf",
-   "bytes": 20220,
-   "sha256": "6769501d1a9777f22cd50a573bc8886049a980e35697d99b3c9f9ed769d85e43"
+   "bytes": 20221,
+   "sha256": "739ab57ff647a71347a4ac16374b2288037c63476a8be458ddf24a6d5e4bd92e"
   },
   {
    "path": "printed-parts/dxf/gear_tie_cross_section.dxf",
-   "bytes": 19826,
-   "sha256": "87a1adbdcbb406f61e63a3a081ecb57e647cdcf83a24fbe088378f40eb302a17"
+   "bytes": 19827,
+   "sha256": "c954b2cc8efc66c0aa2de4a3aaffbe4307d5d172401732c6d8d9eca034495762"
   },
   {
    "path": "printed-parts/dxf/left_screw_end_holder_L1b.dxf",
-   "bytes": 22965,
-   "sha256": "7198f86634bc3270be7e5c8ca13c022fd8a9f6f091785656674ee7de424add2f"
+   "bytes": 22966,
+   "sha256": "a50a3aba204c53267e495f7b56a81fcac820f87a903893b3fcc80eb9484df7cb"
   },
   {
    "path": "printed-parts/dxf/odrive_bracket_v6.dxf",
-   "bytes": 33067,
-   "sha256": "680dbea0d00c203a2e81d11bb31fed07d5699c21f31d91411ff1105f7426cb6b"
+   "bytes": 33068,
+   "sha256": "5d49f6da92b297a8dc9953c99423fb15a4226e2f0fef443b297919734c746b9c"
   },
   {
    "path": "printed-parts/dxf/odrive_bracket_v6_cross_section.dxf",
-   "bytes": 20014,
-   "sha256": "98721d00056ccacfb7b8bc66f93327006fc81a095f6533c0ad8cb23fc2bbf562"
+   "bytes": 20015,
+   "sha256": "23fb7cc0e5f147cb533e9b0c84fe23cfdd5079b3096c21e410f37b7f47eb89ab"
   },
   {
    "path": "printed-parts/dxf/rack_mount_10lb_test.dxf",
-   "bytes": 20800,
-   "sha256": "c6f4e4b97dddf1aa2387903969a8330f49438d11e6ced888b43e599bed195978"
+   "bytes": 20801,
+   "sha256": "02ea2283f0cdb928a36da5f966b307b89354b17bb8a7c802fafd35bc3d009ce1"
   },
   {
    "path": "printed-parts/dxf/rack_mount_10lb_test_cross_section.dxf",
-   "bytes": 43759,
-   "sha256": "a43ccbc745112a4e7643134c3c6130650c897dfda22a40edb1f545400b355d23"
+   "bytes": 43760,
+   "sha256": "58bfe6813864f1b5716a8d4de489ea54221ebb5d2fcfaf5a616d61e51e59197f"
   },
   {
    "path": "printed-parts/dxf/rack_mount_nut_bar_left.dxf",
-   "bytes": 22531,
-   "sha256": "a0a359cdb404c8203ef0ade11f048bc83d081890903e71fd80119bd105fa7812"
+   "bytes": 22532,
+   "sha256": "a22a92ebba193e8b182f52fd87f6119748cad800842c06a13542fc2ba667ac6d"
   },
   {
    "path": "printed-parts/dxf/rack_mount_nut_bar_right.dxf",
-   "bytes": 22514,
-   "sha256": "c6a01a7555ccf8433490c2938d2a0a3a693cd8132ba76383b72be4201b500b15"
+   "bytes": 22515,
+   "sha256": "89bb0bb5e98f0d20793d9c000823487e68263fa2ee36c6b10754b6bf46cc9db1"
   },
   {
    "path": "printed-parts/dxf/README.md",
@@ -3190,268 +3190,268 @@
   },
   {
    "path": "printed-parts/dxf/rear_io_panel_v3.dxf",
-   "bytes": 20367,
-   "sha256": "831cd07310665160fcc4ff0737e014b67e2f0a4bdc76ccc2c9aaa9cc442d7a9a"
+   "bytes": 20368,
+   "sha256": "9f5e91c9f0fb23ee18d65a4297e85ff642f9ba27d6bdf0351302f0ad490dba16"
   },
   {
    "path": "printed-parts/dxf/rope_maze_plate.dxf",
-   "bytes": 31324,
-   "sha256": "93999e640fcfab762953f21a70ec4f1db30204787ae67ab1f504a0b0b3621a24"
+   "bytes": 31325,
+   "sha256": "566f299e524c48602556408fcd64a2a15e6a3cd7532d07575bc5d0334e7268e3"
   },
   {
    "path": "printed-parts/dxf/screen_mount_left.dxf",
-   "bytes": 20505,
-   "sha256": "18d121f19dfcb6b913dd0dff77048d29b1e65e85f354d6c9f7055435979b9a60"
+   "bytes": 20506,
+   "sha256": "eb5967092ede6c322bb99f1e0ec361a1fe9843054add9d54b6509463f7204c7d"
   },
   {
    "path": "printed-parts/dxf/screen_mount_left_cross_section.dxf",
-   "bytes": 19348,
-   "sha256": "08f3ea104769bd6b98ff9cde3983c7e3163ed68887491c15e4f5ed83aaebb899"
+   "bytes": 19349,
+   "sha256": "c2ff84a377e9ec6e42060d7ed1dabee9e10f8469029047387e6fadc416277f37"
   },
   {
    "path": "printed-parts/dxf/screen_mount_right.dxf",
-   "bytes": 20517,
-   "sha256": "1bfc8da3d88b34be4c1f569097337ab37c7737478edea9371e9d70e14164bad0"
+   "bytes": 20518,
+   "sha256": "fd5cf5b275cec68a331924d20515f36f7789163f56c7a1f97d9ae89746e326d1"
   },
   {
    "path": "printed-parts/dxf/screen_mount_right_cross_section.dxf",
-   "bytes": 21232,
-   "sha256": "31cf39f422d6aa8aa88904d5876746ed1a8eef20801be5f128cf181996f92feb"
+   "bytes": 21233,
+   "sha256": "fd9f28e843a146b497abf719b0bcf3e58ea0128d0521b23d4bbaaa576a1127bc"
   },
   {
    "path": "printed-parts/dxf/screw_end_tower_v3.dxf",
-   "bytes": 34858,
-   "sha256": "c588b5f5f2bf75738c3010355f3173a3cb255facd9ce6302a8888b1196642b53"
+   "bytes": 34859,
+   "sha256": "a31486bd9b9fbb232b073ea34bf6c0c838398d2bfdc817f61a5f0a6dfafedf51"
   },
   {
    "path": "printed-parts/dxf/screw_end_tower_v3_cross_section.dxf",
-   "bytes": 20612,
-   "sha256": "ac7ef4909fbbf6caa5cc5e283ef6234324d65440da0dee53d18ea94e451cae3b"
+   "bytes": 20613,
+   "sha256": "5aee2f93c195debceaa55fa962d3d187ab77079253b890236a10563bd21a921f"
   },
   {
    "path": "printed-parts/dxf/screw_gear_15T.dxf",
-   "bytes": 111512,
-   "sha256": "fb56465baf38c80ef28c201686d777ae568cfda130afe6564ff98b23d78ef34d"
+   "bytes": 111513,
+   "sha256": "f64ec0b950ad8a9099043102308cb9a12841d2faae01f73c84fee5dd1a5b196a"
   },
   {
    "path": "printed-parts/dxf/screw_thrust_ring.dxf",
-   "bytes": 18975,
-   "sha256": "f08ca2137f15823fc09d487e122a35b4438bf6553340a49e7e387f6f085972cd"
+   "bytes": 18976,
+   "sha256": "b9ff3f3f00d67244e549f902fa19f9e432318a64fcc070aaaf1231a5696ed1ba"
   },
   {
    "path": "printed-parts/dxf/side_left.dxf",
-   "bytes": 26012,
-   "sha256": "dc4573ed66badd13257969a6de93e5d271806cab48ac317af8b0d872bbebebd4"
+   "bytes": 26013,
+   "sha256": "1453365c0d0ab495f2ebf711c6aa1fd9db2760c2d20ca4eec2d8305f0d481162"
   },
   {
    "path": "printed-parts/dxf/side_left_cross_section.dxf",
-   "bytes": 21217,
-   "sha256": "0d8047040e4194a11402012e92bc3670ea8610b271be8d0e0a448b48fa39c546"
+   "bytes": 21218,
+   "sha256": "9540a1f63329c8937e0de195a47ec37d6239d89eeaf3ef56c9951fb13ed0d6d3"
   },
   {
    "path": "printed-parts/dxf/side_right.dxf",
-   "bytes": 22374,
-   "sha256": "139ad765f3becbb8a65c6c9236faae51673608dee925c3a2134e4817e68d61df"
+   "bytes": 22375,
+   "sha256": "17c7e23e28132f2cce6851e823712cc07b005acc37ef956cd8273f28677b1e1a"
   },
   {
    "path": "printed-parts/dxf/side_right_cross_section.dxf",
-   "bytes": 21218,
-   "sha256": "4ae421b8eb1bd6634c53d0d6b0abca273bc1e51fd0a0e644f584cc887ce67adb"
+   "bytes": 21219,
+   "sha256": "101171c3d34598b8b88e2944c82fd8be132d050bb912de577e34445e417e1a08"
   },
   {
    "path": "printed-parts/dxf/tool_drill_template_L3b.dxf",
-   "bytes": 20906,
-   "sha256": "ca56db913302c62119d34586c86411934b3195208d7c86f74dcb32b928444a1c"
+   "bytes": 20907,
+   "sha256": "91b28318c288106e1628c4aecc5bc3eb048a5da92a6dd6774fe3809c8deae2b3"
   },
   {
    "path": "printed-parts/dxf/tool_magnet_centring_cap.dxf",
-   "bytes": 18974,
-   "sha256": "3dacaf5afd27bfaaa5c8e7a93d791575b5340d648eb8b022e5236817e5417c69"
+   "bytes": 18975,
+   "sha256": "452a154afbc41861ffd4bce14c735aea7ee56e0b08c9d15393578b87fee0704f"
   },
   {
    "path": "printed-parts/dxf/top_tie.dxf",
-   "bytes": 23212,
-   "sha256": "5090c2968eb6b84d92f6564cc31c322aadddba67199e7f7e860d483e4a75d6f0"
+   "bytes": 23213,
+   "sha256": "5cd8f4a9f7df5052908ecb7a859b96f216043d1591be74c8682b6001d5ece1d2"
   },
   {
    "path": "printed-parts/dxf/traveller_frame_v4.dxf",
-   "bytes": 28105,
-   "sha256": "28e445d849135ac9c938389299f8919fb2f7975c531ce46ab0fe852de34796d4"
+   "bytes": 28106,
+   "sha256": "d04239579c335855c4d77ad7a193fcb69097484104b0bea0fd0f2033b1eb9e19"
   },
   {
    "path": "printed-parts/dxf/traveller_frame_v4_cross_section.dxf",
-   "bytes": 46265,
-   "sha256": "14f00ed552152e101df26b1290e2346233d6483553a475c2976001659e6f2847"
+   "bytes": 46266,
+   "sha256": "b843013a0e7cdab167668b8627a260e033c59d240bc407992396a48b3376e03f"
   },
   {
    "path": "printed-parts/dxf/wago_bracket_v2.dxf",
-   "bytes": 19719,
-   "sha256": "db817cf73db34673d81f089fa3941c01aab0161da0b6c9975ff1638383c03bbd"
+   "bytes": 19720,
+   "sha256": "71ac88a5239e3b4c814f409d99c752706125a409e226a1532d65bbe27bc7bcd6"
   },
   {
    "path": "printed-parts/dxf/wago_bracket_v2_cross_section.dxf",
-   "bytes": 22227,
-   "sha256": "f7b22383859b7f4c88f156a051cdf4b735180d57545186ef322a54ec2b6cde9c"
+   "bytes": 22228,
+   "sha256": "02c14405657cb0f49ce2495e9d53dc7cabf5af55a658f0ee4822d8f325cc12eb"
   },
   {
    "path": "printed-parts/exit_bearing_housing_v3.step",
-   "bytes": 408388,
-   "sha256": "8fbec50b99466b29e8a779e3111088be59753e4ac32c8051a14c9246b255f384"
+   "bytes": 408384,
+   "sha256": "286d1ee8c5f0df920a242cd76ab4df77f3f75b2b098e874657c96cbd9676286c"
   },
   {
    "path": "printed-parts/exit_bearing_housing_v3.stl",
    "bytes": 724884,
-   "sha256": "c72d8eb698c683a85e54ca81806dc44ca0040a0d1b7a1f43d63bb6994ec9e62d"
+   "sha256": "3872c033f0409cb163845eabbe872d51001816a13fec68ad17e8d63667da539d"
   },
   {
    "path": "printed-parts/exit_carrier_v6.step",
-   "bytes": 1200533,
-   "sha256": "0f2d08bc3f07f9fb2b7334083702b8e063ea216da9c075b32b2a780f94167298"
+   "bytes": 1200529,
+   "sha256": "9abe388903fd64ad768e2d34a44c75775789e4bf8417cc6d7a2ad3e51eb62845"
   },
   {
    "path": "printed-parts/exit_carrier_v6.stl",
    "bytes": 1914584,
-   "sha256": "089b2fdb3731d55ff0039a748b4838d808d05233b9c6b18c4d0e7327e44e42a1"
+   "sha256": "356b92ffaa56ca349ff64e881362b7a854b6f8bfb08d4b58f807eb4e200493b2"
   },
   {
    "path": "printed-parts/exit_clamp_bar_left_v6.step",
-   "bytes": 136035,
-   "sha256": "f22ff1103ebe639e66e31c659b75e2e96e0261fc175fed9054a0f7b916144174"
+   "bytes": 136031,
+   "sha256": "f9d6891bc41c7728497eb3ede2637addce5b4510f3966778e6fdafbad6dde71e"
   },
   {
    "path": "printed-parts/exit_clamp_bar_left_v6.stl",
    "bytes": 308884,
-   "sha256": "f0516d5659aca163f5e98fd3defa614589f1a2913dfd26e6dfa0fe0de45ae6c6"
+   "sha256": "2602229d7c725b3b5efa8a3818669982425a4f96ec6836d436f766caf25049b1"
   },
   {
    "path": "printed-parts/exit_clamp_bar_right_v6.step",
-   "bytes": 131690,
-   "sha256": "3ac0c6f06ad28eaa37e15505862cb3e4905bb4469bbbe2ce98e8fbb46b14dbeb"
+   "bytes": 131686,
+   "sha256": "9fe77f6e87b8a37bd94d8801dcc119ff240f56ba290f78b055bc8501c8301bfe"
   },
   {
    "path": "printed-parts/exit_clamp_bar_right_v6.stl",
    "bytes": 308884,
-   "sha256": "749e858054a69ae500f1e59dff11e1a6b74e249a0fd44cba5eb9f3ef79b656fe"
+   "sha256": "b74c29dd129f80517537059c94af906d309bb346438575f8495c6d88532432fc"
   },
   {
    "path": "printed-parts/exit_front_retainer_v3.step",
-   "bytes": 954755,
-   "sha256": "b9a17d631e043c9ffac7384925b0a4a28ee9c517669b4d983fcdb63c4d83294f"
+   "bytes": 954751,
+   "sha256": "aebedbd83fad103aae907d7646ab1444f6138b4eabf4ac1fc7566e9c9b35a2e8"
   },
   {
    "path": "printed-parts/exit_front_retainer_v3.stl",
    "bytes": 740284,
-   "sha256": "ee6ebe6063cdd60a9718e93ad5bb517ab84b6981591e486450120e1d06ced8a1"
+   "sha256": "110030d2707228c21ba7ed2c2cf2aeb13ed5d25766c7fdbda7512a82491885b1"
   },
   {
    "path": "printed-parts/exit_rear_retainer_v4.step",
-   "bytes": 186683,
-   "sha256": "89268da03bbd36a8d022bc37efc5cdf81cb4d24d69f8bf7552f824eb53066cd8"
+   "bytes": 186679,
+   "sha256": "380a6816b5cfb683f63b66d57eefb770da10dcf4295717d55d5ff14b2914d55b"
   },
   {
    "path": "printed-parts/exit_rear_retainer_v4.stl",
    "bytes": 250884,
-   "sha256": "62a5fb857e7ee3888357be6d7759cc48d3b24ae69fe80bd4bf869956d11a73a7"
+   "sha256": "efcd45106d9208c5068c504ef63862b9782723de97a5fb6664b4801ec7fb5f2c"
   },
   {
    "path": "printed-parts/fan_duct_frame.step",
-   "bytes": 38000,
-   "sha256": "a4f6ddec4361d9246d8cef861361475cd5110898ef9f6bc3741424afdba954a6"
+   "bytes": 37996,
+   "sha256": "b7a557ae3752549c9bbca54fb7dfe60ac3ecdea77cc6e1da3b61125bb748aa46"
   },
   {
    "path": "printed-parts/fan_duct_frame.stl",
    "bytes": 127684,
-   "sha256": "6180d7930f721ed1417779defe26c8eb9873f34f3d632b540f2e70452c2d11e3"
+   "sha256": "018703de8093f87fc712e7211fbce0cbc57e193d9ad280b0960caa5d043c94ba"
   },
   {
    "path": "printed-parts/fixed_roller_bracket_v3.step",
-   "bytes": 1524863,
-   "sha256": "33822bc78311a27e9031da7da05ecc29e00076f88723fe1414e818cdb04981e4"
+   "bytes": 1524859,
+   "sha256": "a408907092eb686f9d2097b316cd061c3f70df99a238dcc2c8a9544573e25577"
   },
   {
    "path": "printed-parts/fixed_roller_bracket_v3.stl",
    "bytes": 1659184,
-   "sha256": "b3da0447061bdac0093e654cb36886e31b16cccc7378af0d19765b7fa2dd78c8"
+   "sha256": "c4e47c0da83af24f43cd96be6b765007254b968d6dbdd4fd84b20bdaaed527a7"
   },
   {
    "path": "printed-parts/frame.step",
-   "bytes": 617507,
-   "sha256": "af79c9add3187304d00465cc6355e9c0b0a9418d31ff108eb0d9db5fd1aa4f95"
+   "bytes": 617503,
+   "sha256": "a0b70e3a750f75457242a2d1f6d3dfdb25ee4cc7249653fe22a8571f1b66ed7d"
   },
   {
    "path": "printed-parts/frame.stl",
    "bytes": 2447584,
-   "sha256": "3b50eba13ca696b1af090d5f733d6416b6215963e35a9ced1b74ced4b23cc35c"
+   "sha256": "0347aef5075ccacac9948c7ac5835c8fb5207d6f5d63a8aca689c227a9f0caab"
   },
   {
    "path": "printed-parts/front_board_plate_v3.step",
-   "bytes": 514967,
-   "sha256": "7bd1226ef790ca92f64130c4fd56a687721856f12d656ba4b2034b4d6300167b"
+   "bytes": 514963,
+   "sha256": "a8f7674dcfa96efb59842b6ca093fbd8434a1184a5d5a1e1dff005e38460a47e"
   },
   {
    "path": "printed-parts/front_board_plate_v3.stl",
    "bytes": 16218884,
-   "sha256": "c4a9d5919f7e61a005966174bf753d5f592d6816dc33129b5f16449c05a21066"
+   "sha256": "9d23dc8fd9f03ced7f54c62d8ce603d5c5546a0c5b0b4d2fe808121b73068a95"
   },
   {
    "path": "printed-parts/gear_tie.step",
-   "bytes": 189400,
-   "sha256": "248d1b496d9e9b5814b4e60f004aa770d71bfe685f1da77357ed58d6e70ab5b8"
+   "bytes": 189396,
+   "sha256": "b182a8cce06c4c94101db2a01180fc6f9e103e33232202659aa727f04d4fd667"
   },
   {
    "path": "printed-parts/gear_tie.stl",
    "bytes": 175584,
-   "sha256": "77dfcc7e3fbadaee24adc75663246bfaa31ed5bd42c53b85d1b41de68f88da98"
+   "sha256": "aa443e0268f35ee782af5864e6ba7d8bc83e2298b890a8a2c0575e284fa42717"
   },
   {
    "path": "printed-parts/left_screw_end_holder_L1b.step",
-   "bytes": 252262,
-   "sha256": "7e7022573a9500cd48f9b83c0fe5dd725839199b3785c91bff760b6a6ca5001a"
+   "bytes": 252258,
+   "sha256": "6309a02e6aa01d39eb84f9edde0359477ac7a3c516f476e726937855eb4f2056"
   },
   {
    "path": "printed-parts/left_screw_end_holder_L1b.stl",
    "bytes": 137784,
-   "sha256": "43bff9d7e0e29f7351bb12ded765ade1655c91d3fc3ec8cc06716eb3bea4dac8"
+   "sha256": "f1d1489e41f8ed504f2aa73f0dd0dd1efe798687525e985d4b13a6714499f3ca"
   },
   {
    "path": "printed-parts/odrive_bracket_v6.step",
-   "bytes": 528143,
-   "sha256": "aa89acc5423ec1a7366d90b2ac86164d83bdd93c17ae6687699d39b956199fda"
+   "bytes": 528139,
+   "sha256": "e9d7df1b5908e05db91fe928af8b7f0b2041728bff834fc12dc884e4f2493fe1"
   },
   {
    "path": "printed-parts/odrive_bracket_v6.stl",
    "bytes": 496784,
-   "sha256": "04f955f02fd0f2c940a844c24db28942c47fff0371c7600752261e9f4f1bb4d4"
+   "sha256": "895bb3952cc5e49cd874d5846caac37e303d8467ba3ac63876a035ba66e6715c"
   },
   {
    "path": "printed-parts/rack_mount_10lb_test.step",
-   "bytes": 816279,
-   "sha256": "8af3aca27edcfd0a876ab0fb39fa42bc6fc6c694042a03de258056b1a3e18de9"
+   "bytes": 816275,
+   "sha256": "f780ca344f142c1c7b3223eeef8b7e747d02963433cacaffb23fb2dbd3594a80"
   },
   {
    "path": "printed-parts/rack_mount_10lb_test.stl",
    "bytes": 1732684,
-   "sha256": "1a54eba3de53a398dd127b1314cb76c5a7414a4a4e1377956a24263ef9fd985e"
+   "sha256": "550aff8efb6378b43a616c148760d37431d9b9fdefec3afb32b608bf9669d504"
   },
   {
    "path": "printed-parts/rack_mount_nut_bar_left.step",
-   "bytes": 85398,
-   "sha256": "44f8f267b3d3d501ad899ef0e89b910649013639f0912f4343282594fc959667"
+   "bytes": 85394,
+   "sha256": "3c92f902c3b18b3ece61ae6f040a93953c1acd6d2313b9615e568049244555ab"
   },
   {
    "path": "printed-parts/rack_mount_nut_bar_left.stl",
    "bytes": 67484,
-   "sha256": "a68efa19bd00de07afab4536a8787adbfe53855e19ed78248f9e4a5c2a56d75c"
+   "sha256": "0bc532caba126eda30621fe3b66d60df4037e2e74ab9a934d925c83cbc1d08ea"
   },
   {
    "path": "printed-parts/rack_mount_nut_bar_right.step",
-   "bytes": 85481,
-   "sha256": "b6989f474900f8a4ba119e5615c8d75c0af7e40232d4917d5968f95eedf8ddd0"
+   "bytes": 85477,
+   "sha256": "8e0cd65114b6339ca3016038c1765757fa2b1a62d119fcc862f379a53353542f"
   },
   {
    "path": "printed-parts/rack_mount_nut_bar_right.stl",
    "bytes": 67484,
-   "sha256": "48ea661f236391ecc46c8eceb0c19c2c5c875cd31633fc030a1a9e2980b01d74"
+   "sha256": "d927654c9ee0752f2df96ec684dcba27a7862077c52388ab7c525536c092e118"
   },
   {
    "path": "printed-parts/README.md",
@@ -3460,148 +3460,148 @@
   },
   {
    "path": "printed-parts/rear_io_panel_v3.step",
-   "bytes": 117831,
-   "sha256": "9168ee17fc443fdd3c97d475359a101e972dca23acbc47a46e86b169a137f1cf"
+   "bytes": 117827,
+   "sha256": "9df49ffdbf00a5adf9006515a5d4860c847f626a3e1953910bc877412a324c2b"
   },
   {
    "path": "printed-parts/rear_io_panel_v3.stl",
    "bytes": 258484,
-   "sha256": "725972d4ac801450ce75dc974f4210273d26e9f8dd1daea8222c63aba255cf55"
+   "sha256": "2a9362efea62e661f54a5056e7948a5a91f56a3e3acdd4501b99d06be96588d8"
   },
   {
    "path": "printed-parts/rope_maze_plate.step",
-   "bytes": 284799,
-   "sha256": "a4557d5399d5cc14a7423b1455c70f36d4a0d5df641405e58019addb5c6bebb4"
+   "bytes": 284795,
+   "sha256": "88d70987deef5edd9109b9d3252a8e89c41df21e68d6c3567f091ee7f74ec23b"
   },
   {
    "path": "printed-parts/rope_maze_plate.stl",
    "bytes": 999884,
-   "sha256": "972b7d06c58333854df094e92bc9f6a58146efc8b2f9646b24cbd61ad2fc4044"
+   "sha256": "b211df9f49ce9728c83d57df116628e40e7403a58815323dba1121e16c8860de"
   },
   {
    "path": "printed-parts/screen_mount_left.step",
-   "bytes": 48099,
-   "sha256": "5a3403d56ce451bdc6fbf64f5468213533a5c4752ccf42221671316093d2c1e5"
+   "bytes": 48095,
+   "sha256": "d6c8844eb8274a9a4d6d26c0de2bacdad62756207bc53e6d8c994157d893de33"
   },
   {
    "path": "printed-parts/screen_mount_left.stl",
    "bytes": 153484,
-   "sha256": "a67d5af1bb4c424bb8012f0cb3b5c0ff1aa54e3794aaf36044ef2b8200cc4c3c"
+   "sha256": "ab8b741ee8e87fb0e8c10726d5add2252a07cab653829a0e5f9343b260c61389"
   },
   {
    "path": "printed-parts/screen_mount_right.step",
-   "bytes": 69123,
-   "sha256": "4d85e2b2f28f73a3e1c6a4a0a9d24303d2bba914d2b579eead5b2a9d5e11199f"
+   "bytes": 69119,
+   "sha256": "c44ee2f52f8a8fe75c5fa48263c1221b83e9913435a9685eac3382666cad079a"
   },
   {
    "path": "printed-parts/screen_mount_right.stl",
    "bytes": 154684,
-   "sha256": "361677ef865fd0a90e44d8e78575cb658c1ced1e4499c5c4cba83d24ad37378a"
+   "sha256": "e2987f8dc4a62ed92028190c28855187d51bfd3cc930cc3f85c5f3434c1f796a"
   },
   {
    "path": "printed-parts/screw_end_tower_v3.step",
-   "bytes": 296346,
-   "sha256": "e2c917058b778bd89713e93e4894a26c298fbf6bb1a5668c2ca4bc556680e98c"
+   "bytes": 296342,
+   "sha256": "782b9ec0b8a7883ddd6f560ea0bd01de12c1cd5cd62f19dc51d149b60aa6177e"
   },
   {
    "path": "printed-parts/screw_end_tower_v3.stl",
    "bytes": 961084,
-   "sha256": "0125e035070e11b5c74eeb0cef77e336fb51991905df7b2e5e6677c775edc569"
+   "sha256": "e6fa5da56a83a0e8070f894a1a41579381b690e2c784ba3e6969dbe22b727ea7"
   },
   {
    "path": "printed-parts/screw_gear_15T.step",
-   "bytes": 2248047,
-   "sha256": "0a60e785e1267f2d4a2542d443c12067ef15414ade8f788211b8f65c3247e0df"
+   "bytes": 2248043,
+   "sha256": "b677591ba95a408edd8b390e4c25efb231fb87094282f74a25c132014464cd10"
   },
   {
    "path": "printed-parts/screw_gear_15T.stl",
    "bytes": 434684,
-   "sha256": "8096c7d7de83e961f66f4c606fba43b81d91a1a298573853a67922efa717fc00"
+   "sha256": "b74fd9b8f0d75b175f8f183054e8395bfa522cb6b2523655b019385502be734c"
   },
   {
    "path": "printed-parts/screw_thrust_ring.step",
-   "bytes": 9269,
-   "sha256": "5996e596994aec0946c1e4031d8df2ba48d7983d32a4e3177098806c1e5880cf"
+   "bytes": 9265,
+   "sha256": "53b47d6314dfb5df4320c9ecbde8a480d6187c07cbafb71a97bca786078c81ee"
   },
   {
    "path": "printed-parts/screw_thrust_ring.stl",
    "bytes": 100884,
-   "sha256": "09073ca17e10bd0976430646d7ece58400b9f6ca8e5d6d8467f810b5664d5056"
+   "sha256": "f71280e1e129df29d0ef686b5a51166e9ce7ebae05c8ec2b2a3552d70cb24c58"
   },
   {
    "path": "printed-parts/side_left.step",
-   "bytes": 667052,
-   "sha256": "b47b3f42bde947211a2dcb92bc2c1d4127f41bac23235634c52524d80c4a6e0d"
+   "bytes": 667048,
+   "sha256": "04257f3914b338a7dbc8f7805db011aafdce8e6a249ed25294231ca66d802b4e"
   },
   {
    "path": "printed-parts/side_left.stl",
    "bytes": 2411584,
-   "sha256": "2f180ec1ca9f9217d5aa3d81aa7b3570ce6ce0cf0ab9d8b648f93f91086ba5ed"
+   "sha256": "d9faf57cb5e7193b8a12fbc1953791270c241726d4960c09fa9b079bb78882d2"
   },
   {
    "path": "printed-parts/side_right.step",
-   "bytes": 733999,
-   "sha256": "34aa63d61b74bc0fbffb74a955db2c91cb67308f0c902e1f4380e9cdd0aa2c3e"
+   "bytes": 733995,
+   "sha256": "93d1b3ecd08698c62ecc3e964b9e4d0c2ea922dc2b328ee0e45427c23b9fa4b1"
   },
   {
    "path": "printed-parts/side_right.stl",
    "bytes": 1841684,
-   "sha256": "08b943d326e9f3367ef3e8a976425521f1b71a67a920d505b2acaa0388698b43"
+   "sha256": "cdea89f09ff5abd92d362f1c68ee4537442964be01abcaa7a53b4b3844b402fd"
   },
   {
    "path": "printed-parts/tools/tool_drill_template_L3b.step",
-   "bytes": 53431,
-   "sha256": "6b0d87264859b16ab67e8fa6f562e5d9a9a610a3fb2d172730b49e36eba531f1"
+   "bytes": 53427,
+   "sha256": "53d912f167aedfadb114421f6d5e8d337264634d705e5522c2c6428fa4c1c1e4"
   },
   {
    "path": "printed-parts/tools/tool_drill_template_L3b.stl",
    "bytes": 115884,
-   "sha256": "503f5879129de1a95b1d4d1e882d00b5477e19ba14298a165f7af5a971ca996c"
+   "sha256": "390caad4b587c12b3e9cddcfac36442559c5f6ddd466fdcbe37eb68f1f1b9cf4"
   },
   {
    "path": "printed-parts/tools/tool_magnet_centring_cap.step",
-   "bytes": 19622,
-   "sha256": "371733283a971c83d17a529b600604bc56d079fc23cbc5ca528517bbe53f4389"
+   "bytes": 19618,
+   "sha256": "3e3cb7805ef1f8aa5a27776e1d7f05440d6508da97b5566e7b7114469be0d425"
   },
   {
    "path": "printed-parts/tools/tool_magnet_centring_cap.stl",
    "bytes": 239484,
-   "sha256": "ce5e47e1c16510f9d2607353b82301f92bc5aa5245fd1cac047878da11ce2f25"
+   "sha256": "6000f501c273e887f35abb6ff90af2a70c3d60d5ab09fd57f09009fce8db26db"
   },
   {
    "path": "printed-parts/top_tie.step",
-   "bytes": 57944,
-   "sha256": "336f4ce0b406a748a7b4da3dd42a11dcb289495915e13e198d35f5f2f60b1ec4"
+   "bytes": 57940,
+   "sha256": "4b778f48bd00835b6a06b875172286758c0ca19d96af90b42e797de038e368b7"
   },
   {
    "path": "printed-parts/top_tie.stl",
    "bytes": 103884,
-   "sha256": "5f750e75ad3bbde8094af2c33583d57629bb1520ddfb14d7a552ccfb08e711d2"
+   "sha256": "70555863533f8e0b40d1db6a0528480f34dafc972e3df917781e8769cd14e648"
   },
   {
    "path": "printed-parts/traveller_frame_v4.step",
-   "bytes": 1506580,
-   "sha256": "baeed55e0905eb257bc87542e7ef3da0cc1beb1eeb3bb90284d7362c62bb457f"
+   "bytes": 1506576,
+   "sha256": "db0d01a99b255a1d939d1e27e85ab5ea5f1381c1a371d0e743a65973d0c0b7e1"
   },
   {
    "path": "printed-parts/traveller_frame_v4.stl",
    "bytes": 1493084,
-   "sha256": "548601869dae9e8ac4f3dfd3b16fdb28c9e62b7548a0171a0572cd5de686871c"
+   "sha256": "0c5e4015838838c3fc00fe3fc0d806368bc6ebd5b29816b094589ea4cf25673b"
   },
   {
    "path": "printed-parts/wago_bracket_v2.step",
-   "bytes": 87640,
-   "sha256": "978ff2ff51a0c16e98373285f6156fd2858377beb85e6ea54a13ac2dbd6086cb"
+   "bytes": 87636,
+   "sha256": "eb2fa9c830fdab03917d05fe0b6226020116316053f2bc4b170e1e01d1cdb5fc"
   },
   {
    "path": "printed-parts/wago_bracket_v2.stl",
    "bytes": 134484,
-   "sha256": "817fb2ebf9560d5c53a604dc2427f582fdf4162f23ec383ba4cc6d9c27af8ba5"
+   "sha256": "ceb4aafd9edb45b4a31bd21f19f22194172fb7fc3643150de5411656459c13b3"
   },
   {
    "path": "README.md",
-   "bytes": 7308,
-   "sha256": "33ce13715d4a2eb27d4d02096e866acde651d69d70cd3964c9af34acca57806d"
+   "bytes": 7300,
+   "sha256": "a83a6093ec28bb8c7908a32ff7996f86af127f5188c2c1ed2cc70f27dffc733d"
   },
   {
    "path": "VENDOR_CAD.md",
@@ -3610,8 +3610,8 @@
   },
   {
    "path": "VERIFY_REPORT.md",
-   "bytes": 38527,
-   "sha256": "e09ded593305ec2d1a0bd10abe8d28014fe6cb567c72238357cb297d25673405"
+   "bytes": 38523,
+   "sha256": "9e2aa8c6b9134e92c8d4526cfb4f0ea56ea4aec4eef5a92c1799362177d74d4f"
   },
   {
    "path": "WIRING.md",
