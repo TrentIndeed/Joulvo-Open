@@ -93,5 +93,4 @@ not released yet.
 ## Sharing your changes
 
 With the verified release the hardware is licensed CERN-OHL-S-2.0 (share-alike): if you distribute a modified version,
-publish your modified design files under the same license. The Joulvo and Joulvo Gym names and logo, and the earlier
-KINETIQ and Kinetiq Gym ones, are not licensed. Contributions to the project open with the verified release.
+publish your modified design files under the same license. The Joulvo and Joulvo Open names and logos, including all previous project names and logos, are not licensed. Contributions to the project open with the verified release.

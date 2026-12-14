@@ -1,6 +1,6 @@
 # Licences for this folder
 
-Copyright (c) 2026 the maker of Joulvo Gym. The full licence texts are in [LICENSES/](LICENSES/), copied unchanged from the
+Copyright (c) 2026 the maker of Joulvo. The full licence texts are in [LICENSES/](LICENSES/), copied unchanged from the
 project's repository.
 
 | What | Licence | Full text |
@@ -13,7 +13,7 @@ The firmware and the Pi app are the bench versions V0 ran, not commissioned for 
 `firmware/prebuilt/` also holds libraries under their own licences (LGPL-2.1, Apache-2.0, MIT): see `firmware/prebuilt/NOTICES.md`. The fonts bundled with the Pi app
 keep their own licence (SIL Open Font License, its text beside them).
 
-**Names and logo:** Joulvo, Joulvo Gym and the Joulvo logo are not licensed by any of the above. See the repository's
+**Names and logo:** Joulvo and Joulvo Open, their logos and all earlier project names and logos are not licensed by any of the above. See the repository's
 `LICENSE.md` for what you may and may not do with them.
 
 **JBD's drawing:** the BMS wiring drawing shown in the build-alongs' BMS steps is JBD's own 10S drawing for its SP17S005 board. It belongs to JBD and is not covered by these licences.
